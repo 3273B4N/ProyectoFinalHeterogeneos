@@ -1,0 +1,69 @@
+Cargando MNIST desde /home/el5859/neuroevo_cpu/ProyectoFinalHeterogeneos/neuroevo/../examples/mnist/mnist ...
+Tarea mnist | evaluador cpu | poblacion 150 | 1000 muestras de entrenamiento | 1000 de prueba | 100 generaciones | semilla 42 | hilos OpenMP 4
+Ajustes: FIX_BIAS=1 PROTECT_ELITE=1 TEMPLATE_PARAMS=0
+
+gen    0 | train  18.9% | test  12.8% | evaluar 1.54s especiar 5.45s cruzar 1.40s mutar 0.002s
+gen   10 | train  38.5% | test  36.7% | evaluar 1.69s especiar 5.47s cruzar 1.41s mutar 0.003s
+gen   20 | train  46.1% | test  39.7% | evaluar 1.97s especiar 5.42s cruzar 1.41s mutar 0.003s
+gen   30 | train  49.8% | test  43.6% | evaluar 1.91s especiar 5.43s cruzar 1.40s mutar 0.004s
+gen   40 | train  53.4% | test  44.2% | evaluar 2.05s especiar 5.43s cruzar 1.41s mutar 0.002s
+gen   50 | train  55.2% | test  45.4% | evaluar 2.18s especiar 5.45s cruzar 1.41s mutar 0.002s
+gen   60 | train  58.3% | test  48.7% | evaluar 2.35s especiar 5.46s cruzar 1.41s mutar 0.005s
+gen   70 | train  59.8% | test  48.2% | evaluar 2.42s especiar 5.46s cruzar 1.41s mutar 0.003s
+gen   80 | train  60.5% | test  49.5% | evaluar 2.35s especiar 5.47s cruzar 1.42s mutar 0.003s
+gen   90 | train  61.8% | test  53.4% | evaluar 2.44s especiar 5.45s cruzar 1.41s mutar 0.004s
+gen   99 | train  62.7% | test  51.2% | evaluar 2.47s especiar 5.44s cruzar 1.40s mutar 0.002s
+
+Tiempo total 899.6s: evaluar 24% | especiar 61% | cruzar 16% | mutar 0%
+(+ 0.59s evaluando en prueba, fuera de las etapas anteriores)
+
+Ejemplos con el mejor individuo:
+                                
+                                
+                                
+          ::--..                
+          ****%%%%%%%%%%++      
+                ......++++      
+                    ..@@..      
+                    **==        
+                  ..%%..        
+                  ##==          
+                ==##            
+              ..@@..            
+              **@@..            
+              --::              
+    real: 7   NEAT dice: 7
+
+                                
+              ::====..          
+            ++@@%%%%++          
+          ..@@::  ++**          
+                ..%%++          
+                **%%..          
+              ==@@::            
+            ..%%++              
+            ++%%..              
+            @@++        ..----  
+            %%@@@@@@##%%@@%%##::
+            ..::--====::        
+                                
+                                
+    real: 2   NEAT dice: 5
+
+                                
+                                
+                    **::        
+                    ##          
+                  --++          
+                  **==          
+                ..##..          
+                --##            
+                **--            
+                %%::            
+              ::@@..            
+              ==++              
+                                
+                                
+    real: 1   NEAT dice: 1
+
+Registro por generacion en mnist_neat_log.csv
