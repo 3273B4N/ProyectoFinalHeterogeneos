@@ -1,0 +1,73 @@
+Cargando MNIST desde /home/el5859/neuroevo_cpu/ProyectoFinalHeterogeneos/neuroevo/../examples/mnist/mnist ...
+Tarea mnist | evaluador fpga | poblacion 150 | 1000 muestras de entrenamiento | 1000 de prueba | 100 generaciones | semilla 42 | hilos OpenMP 4
+Ajustes: FIX_BIAS=1 PROTECT_ELITE=1 TEMPLATE_PARAMS=0
+
+gen    0 | train  18.9% | test  12.8% | evaluar 0.52s especiar 5.43s cruzar 1.41s mutar 0.002s
+gen   10 | train  35.0% | test  31.3% | evaluar 0.52s especiar 5.45s cruzar 1.40s mutar 0.003s
+gen   20 | train  41.9% | test  38.2% | evaluar 0.52s especiar 5.42s cruzar 1.41s mutar 0.004s
+gen   30 | train  50.5% | test  45.0% | evaluar 0.53s especiar 5.43s cruzar 1.41s mutar 0.002s
+gen   40 | train  54.9% | test  49.5% | evaluar 0.55s especiar 5.47s cruzar 1.41s mutar 0.005s
+gen   50 | train  59.1% | test  54.1% | evaluar 0.55s especiar 5.42s cruzar 1.42s mutar 0.004s
+gen   60 | train  61.3% | test  53.9% | evaluar 0.56s especiar 5.44s cruzar 1.42s mutar 0.004s
+gen   70 | train  65.0% | test  59.4% | evaluar 0.57s especiar 5.47s cruzar 1.41s mutar 0.003s
+gen   80 | train  67.0% | test  58.5% | evaluar 0.57s especiar 5.49s cruzar 1.42s mutar 0.003s
+gen   90 | train  68.4% | test  58.8% | evaluar 0.57s especiar 5.52s cruzar 2.21s mutar 0.002s
+gen   99 | train  70.5% | test  62.6% | evaluar 0.59s especiar 5.54s cruzar 1.89s mutar 0.003s
+
+Tiempo total 747.5s: evaluar 7% | especiar 73% | cruzar 20% | mutar 0%
+(+ 0.67s evaluando en prueba, fuera de las etapas anteriores)
+  sub-etapa pack       0.78s (incluida en evaluar)
+  sub-etapa h2d        0.18s (incluida en evaluar)
+  sub-etapa kernel     52.48s (incluida en evaluar)
+  sub-etapa d2h        1.55s (incluida en evaluar)
+
+Ejemplos con el mejor individuo:
+                                
+                                
+                                
+          ::--..                
+          ****%%%%%%%%%%++      
+                ......++++      
+                    ..@@..      
+                    **==        
+                  ..%%..        
+                  ##==          
+                ==##            
+              ..@@..            
+              **@@..            
+              --::              
+    real: 7   NEAT dice: 7
+
+                                
+              ::====..          
+            ++@@%%%%++          
+          ..@@::  ++**          
+                ..%%++          
+                **%%..          
+              ==@@::            
+            ..%%++              
+            ++%%..              
+            @@++        ..----  
+            %%@@@@@@##%%@@%%##::
+            ..::--====::        
+                                
+                                
+    real: 2   NEAT dice: 0
+
+                                
+                                
+                    **::        
+                    ##          
+                  --++          
+                  **==          
+                ..##..          
+                --##            
+                **--            
+                %%::            
+              ::@@..            
+              ==++              
+                                
+                                
+    real: 1   NEAT dice: 1
+
+Registro por generacion en results/fpga_v3_lanes8/run2.csv
