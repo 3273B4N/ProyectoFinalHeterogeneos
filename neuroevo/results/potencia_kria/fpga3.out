@@ -1,0 +1,65 @@
+Cargando MNIST desde /home/el5859/neuroevo_cpu/ProyectoFinalHeterogeneos/neuroevo/../examples/mnist/mnist ...
+Tarea mnist | evaluador fpga | poblacion 150 | 1000 muestras de entrenamiento | 1000 de prueba | 20 generaciones | semilla 42 | hilos OpenMP 4
+Ajustes: FIX_BIAS=1 PROTECT_ELITE=1 TEMPLATE_PARAMS=0
+
+gen    0 | train  18.9% | test  12.8% | evaluar 0.52s especiar 5.43s cruzar 1.43s mutar 0.002s
+gen   10 | train  40.3% | test  32.8% | evaluar 0.53s especiar 5.45s cruzar 1.44s mutar 0.003s
+gen   19 | train  44.1% | test  32.7% | evaluar 0.52s especiar 5.45s cruzar 1.44s mutar 0.003s
+
+Tiempo total 147.9s: evaluar 7% | especiar 74% | cruzar 19% | mutar 0%
+(+ 0.12s evaluando en prueba, fuera de las etapas anteriores)
+  sub-etapa pack       0.16s (incluida en evaluar)
+  sub-etapa h2d        0.04s (incluida en evaluar)
+  sub-etapa kernel     9.91s (incluida en evaluar)
+  sub-etapa d2h        0.30s (incluida en evaluar)
+
+Ejemplos con el mejor individuo:
+                                
+                                
+                                
+          ::--..                
+          ****%%%%%%%%%%++      
+                ......++++      
+                    ..@@..      
+                    **==        
+                  ..%%..        
+                  ##==          
+                ==##            
+              ..@@..            
+              **@@..            
+              --::              
+    real: 7   NEAT dice: 7
+
+                                
+              ::====..          
+            ++@@%%%%++          
+          ..@@::  ++**          
+                ..%%++          
+                **%%..          
+              ==@@::            
+            ..%%++              
+            ++%%..              
+            @@++        ..----  
+            %%@@@@@@##%%@@%%##::
+            ..::--====::        
+                                
+                                
+    real: 2   NEAT dice: 0
+
+                                
+                                
+                    **::        
+                    ##          
+                  --++          
+                  **==          
+                ..##..          
+                --##            
+                **--            
+                %%::            
+              ::@@..            
+              ==++              
+                                
+                                
+    real: 1   NEAT dice: 1
+
+Registro por generacion en mnist_neat_log.csv
